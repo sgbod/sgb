@@ -6,8 +6,8 @@
 <meta name="viewport" content="width=device-width,initial-scale=1,maximum-scale=1,user-scalable=no">
 <meta name="theme-color" content="#4a0e17">
 <link rel="manifest" href="manifest.json">
-<link rel="icon" type="image/png" href="https://icons8.com">
-<link rel="apple-touch-icon" href="https://icons8.com">
+<link rel="icon" type="image/png" href="icon.png">
+<link rel="apple-touch-icon" href="icon.png">
 <title>Strateji Geliştirme Başkanlığı</title>
 <style>
   body{margin:0;height:100vh;display:flex;flex-direction:column;align-items:center;justify-content:center;background:linear-gradient(135deg,#2d060c,#6b1420);color:#fff;font-family:sans-serif;text-align:center;padding:20px}
@@ -15,13 +15,14 @@
 </style>
 </head>
 <body>
-  <div style="font-size:54px">⚖️</div>
-  <h2 style="margin:10px 0 4px">Strateji Geliştirme Başkanlığı</h2>
+  <img src="icon.png" alt="SGB" style="width:120px;height:120px;border-radius:26px;box-shadow:0 8px 24px rgba(0,0,0,.35)">
+  <h2 style="margin:14px 0 4px">Strateji Geliştirme Başkanlığı</h2>
   <p style="color:#f3d5b5;font-size:13px;margin:0">Ödenek Yönetim Sistemi</p>
-  <a class="btn" href="https://script.google.com/macros/s/AKfycbwtmgoavhY9LR7hFR0tYwbSCUTEvtKtAsa1wudIjpn35p85NpTCJclwJ58ygycS3HzxBg/exec">Sisteme Giriş Yap →</a>
+  <a class="btn" href="https://google.com">Sisteme Giriş Yap →</a>
   <script>
+    if ('serviceWorker' in navigator) navigator.serviceWorker.register('sw.js');
     if (window.matchMedia('(display-mode: standalone)').matches || window.navigator.standalone) {
-      window.location.replace("https://script.google.com/macros/s/AKfycbwtmgoavhY9LR7hFR0tYwbSCUTEvtKtAsa1wudIjpn35p85NpTCJclwJ58ygycS3HzxBg/exec");
+      window.location.replace("https://google.com");
     }
   </script>
 </body>
