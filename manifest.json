@@ -1,0 +1,19 @@
+{
+  "name": "Strateji Geliştirme Başkanlığı",
+  "short_name": "SGB Ödenek",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#4a0e17",
+  "theme_color": "#4a0e17",
+  "icons": [
+    {
+      "src": "icon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any maskable"
+    }
+  ]
+}
+
