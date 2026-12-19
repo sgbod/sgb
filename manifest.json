@@ -1,19 +1,24 @@
 {
   "name": "Strateji Geliştirme Başkanlığı",
   "short_name": "SGB Ödenek",
-  "start_url": "./",
-  "scope": "./",
+  "start_url": "/sgb/",
+  "scope": "/sgb/",
   "display": "standalone",
   "orientation": "portrait",
   "background_color": "#4a0e17",
   "theme_color": "#4a0e17",
   "icons": [
     {
-      "src": "icon.svg",
-      "sizes": "any",
-      "type": "image/svg+xml",
-      "purpose": "any maskable"
+      "src": "https://icons8.com",
+      "sizes": "192x192",
+      "type": "image/png",
+      "purpose": "any"
+    },
+    {
+      "src": "https://icons8.com",
+      "sizes": "512x512",
+      "type": "image/png",
+      "purpose": "any"
     }
   ]
 }
-
